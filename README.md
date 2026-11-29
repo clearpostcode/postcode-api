@@ -104,7 +104,8 @@ example answer. Rebuild it with `node postman/generate.mjs`.
 ## Working on this repository
 
 - `node scripts/generate.mjs` writes both SDKs' types from `openapi/openapi.json`; `--update` refreshes the document
-  from the live API first; `--check` (run by both test suites) fails when the types are behind.
+  from the live API first (`--update spec.json` reads a file, for a release prepared while an API deploy is under way:
+  publish once `--live` passes); `--check` (run by both test suites) fails when the types are behind.
 - JavaScript: `cd npm && npm test` (mocked API), `npm run smoke` (every README block, live, keyless),
   `npm run check:package` (publint and attw).
 - Python: `cd pypi && uv run pytest`, `uv run ruff check`, `uv run mypy`, `uv run python scripts/smoke.py` (live).
