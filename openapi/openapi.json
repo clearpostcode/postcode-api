@@ -6865,8 +6865,8 @@
          "meta": {
           "edition": "2026-12",
           "coverage": "Every UK address that receives post, Northern Ireland included",
-          "source": "Royal Mail PAF",
-          "acknowledgement": "Address data from Royal Mail's Postcode Address File (PAF®). Royal Mail owns the intellectual property rights in PAF® data and the PAF® brand.",
+          "source": "Address lookup",
+          "acknowledgement": "The data owner's credit line, as it asks us to show it.",
           "terms": "https://clearpostcode.co.uk/address-lookup/terms",
           "docs": "https://clearpostcode.co.uk/developers/docs"
          }
@@ -7346,8 +7346,8 @@
          "meta": {
           "edition": "2026-12",
           "coverage": "Every UK address that receives post, Northern Ireland included",
-          "source": "Royal Mail PAF",
-          "acknowledgement": "Address data from Royal Mail's Postcode Address File (PAF®). Royal Mail owns the intellectual property rights in PAF® data and the PAF® brand.",
+          "source": "Address lookup",
+          "acknowledgement": "The data owner's credit line, as it asks us to show it.",
           "terms": "https://clearpostcode.co.uk/address-lookup/terms",
           "docs": "https://clearpostcode.co.uk/developers/docs"
          }
@@ -7791,8 +7791,8 @@
          "meta": {
           "edition": "2026-12",
           "coverage": "Every UK address that receives post, Northern Ireland included",
-          "source": "Royal Mail PAF",
-          "acknowledgement": "Address data from Royal Mail's Postcode Address File (PAF®). Royal Mail owns the intellectual property rights in PAF® data and the PAF® brand.",
+          "source": "Address lookup",
+          "acknowledgement": "The data owner's credit line, as it asks us to show it.",
           "terms": "https://clearpostcode.co.uk/address-lookup/terms",
           "docs": "https://clearpostcode.co.uk/developers/docs"
          }
@@ -8253,8 +8253,8 @@
          "meta": {
           "edition": "2026-12",
           "coverage": "Every UK address that receives post, Northern Ireland included",
-          "source": "Royal Mail PAF",
-          "acknowledgement": "Address data from Royal Mail's Postcode Address File (PAF®). Royal Mail owns the intellectual property rights in PAF® data and the PAF® brand.",
+          "source": "Address lookup",
+          "acknowledgement": "The data owner's credit line, as it asks us to show it.",
           "terms": "https://clearpostcode.co.uk/address-lookup/terms",
           "docs": "https://clearpostcode.co.uk/developers/docs"
          }
