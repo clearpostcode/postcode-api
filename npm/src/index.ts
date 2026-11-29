@@ -1,6 +1,6 @@
 /**
  * ClearPostcode: UK postcode data (lookup, validation, autocomplete, nearest, reverse geocoding, distance, districts,
- * sectors, areas and places) and Address lookup (Royal Mail PAF, early access). No dependencies.
+ * sectors, areas and places) and Address lookup (early access). No dependencies.
  * Docs: https://clearpostcode.co.uk/developers/docs
  */
 import { Client, type ClientOptions, transportConfig } from "./client.ts";

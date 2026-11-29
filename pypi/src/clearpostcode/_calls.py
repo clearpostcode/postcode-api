@@ -111,7 +111,7 @@ def usage() -> Call[Usage, Meta]:
     return Call("usage")
 
 
-#: Address lookup (Royal Mail PAF, early access): each SDK call's operation and parameter names.
+#: Address lookup (early access): each SDK call's operation and parameter names.
 ROUTES = {
     "by_postcode": {"op": "addressesByPostcode", "postcode": "postcode", "cursor": "cursor"},
     "suggest": {"op": "addressSuggest", "q": "q", "container": "container", "limit": "limit"},

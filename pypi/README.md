@@ -2,7 +2,7 @@
 
 Every UK postcode, answered in milliseconds: look up, validate and autocomplete postcodes, with the council, ward,
 constituency, coordinates, police force, NHS area and deprivation decile behind each one. Find the nearest postcodes,
-reverse geocode a point, measure distances, list a district, search places, and look up full Royal Mail addresses.
+reverse geocode a point, measure distances, list a district, search places, and look up full addresses.
 
 - **Typed end to end:** every answer is a `TypedDict` generated from the API's OpenAPI document, every error a class,
   and a full lookup is a `PostcodeRecord` with every field. mypy strict and pyright check each one.
@@ -12,7 +12,7 @@ reverse geocode a point, measure distances, list a district, search places, and 
 - **Free to start:** 10,000 postcode lookups a month on a free key, no card, and many calls work with no key at all.
 
 Two products, one key: **Postcode data** (every UK postcode and its areas, from open data) and **Address lookup**
-(every address at a postcode, from Royal Mail PAF). Python 3.11 or later.
+(every address at a postcode). Python 3.11 or later.
 
 ## Install
 
@@ -158,8 +158,8 @@ only on answers that say nothing was billed (429 and 503).
 
 ## Address lookup
 
-Full UK address lookup on Royal Mail's Postcode Address File: the customer types a postcode or the start of an
-address, picks it from the list, and you save a clean Royal Mail address. It is in early access and switches on per
+Full UK address lookup: the customer types a postcode or the start of an
+address, picks it from the list, and you save a clean address. It is in early access and switches on per
 account: once the business your key serves has Address lookup switched on in your
 [dashboard](https://clearpostcode.co.uk/dashboard#address-lookup), every call below answers. Until then they raise
 `PermissionDeniedError` with code `address_lookup_not_enabled`. Join at

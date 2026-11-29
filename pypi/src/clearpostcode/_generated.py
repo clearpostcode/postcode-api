@@ -326,7 +326,7 @@ class AddressWelsh(TypedDict):
 
 
 class Address(TypedDict):
-    #: Royal Mail's Unique Delivery Point Reference Number.
+    #: The Unique Delivery Point Reference Number: one delivery point's own number.
     udprn: str
     #: Multiple Residence unit number (null: not a unit).
     umprn: str | None
@@ -379,11 +379,11 @@ class SuggestedContainer(TypedDict):
 
 
 class AddressMeta(TypedDict):
-    #: The Royal Mail PAF edition answering.
+    #: The address data edition answering.
     edition: str
     coverage: str
     source: str
-    #: Royal Mail's ownership of PAF data: show it where your product credits its data.
+    #: The data owner's credit line: show it where your product credits its data.
     acknowledgement: str
     #: The End User Terms this data is used under.
     terms: str
@@ -420,7 +420,7 @@ class Meta(TypedDict):
     next_cursor: NotRequired[str | None]
     next: NotRequired[str | None]
     source: NotRequired[str]
-    #: Royal Mail's ownership of PAF data, on an answer that used it (a Northern Ireland postcode validated against PAF).
+    #: The data owner's credit line, on an answer that used address data (a Northern Ireland postcode validated against it).
     acknowledgement: NotRequired[str]
 
 

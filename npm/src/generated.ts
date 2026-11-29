@@ -278,7 +278,7 @@ export interface AddressWelsh {
 }
 
 export interface Address {
-  /** Royal Mail's Unique Delivery Point Reference Number. */
+  /** The Unique Delivery Point Reference Number: one delivery point's own number. */
   udprn: string;
   /** Multiple Residence unit number (null: not a unit). */
   umprn: string | null;
@@ -331,11 +331,11 @@ export interface SuggestedContainer {
 }
 
 export interface AddressMeta {
-  /** The Royal Mail PAF edition answering. */
+  /** The address data edition answering. */
   edition: string;
   coverage: string;
   source: string;
-  /** Royal Mail's ownership of PAF data: show it where your product credits its data. */
+  /** The data owner's credit line: show it where your product credits its data. */
   acknowledgement: string;
   /** The End User Terms this data is used under. */
   terms: string;
@@ -368,7 +368,7 @@ export interface Meta {
   next_cursor?: string | null;
   next?: string | null;
   source?: string;
-  /** Royal Mail's ownership of PAF data, on an answer that used it (a Northern Ireland postcode validated against PAF). */
+  /** The data owner's credit line, on an answer that used address data (a Northern Ireland postcode validated against it). */
   acknowledgement?: string;
 }
 

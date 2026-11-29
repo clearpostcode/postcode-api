@@ -3,7 +3,7 @@
  * Plugin Name:       ClearPostcode
  * Plugin URI:        https://clearpostcode.co.uk/integrations/woocommerce
  * Description:       UK postcodes formatted, checked and suggested as they are typed, at WooCommerce checkout, in Contact Form 7 and WPForms, and in a postcode checker for any page. Address lookup with a key that has it.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            ClearPostcode
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const CLEAR_POSTCODE_VERSION = '1.1.0';
+const CLEAR_POSTCODE_VERSION = '1.1.1';
 const CLEAR_POSTCODE_API     = 'https://api.clearpostcode.co.uk/v1';
 const CLEAR_POSTCODE_FILE    = __FILE__;
 

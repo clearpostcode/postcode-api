@@ -151,7 +151,7 @@
                 }
               ]
             },
-            "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against Royal Mail PAF instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found)"
+            "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against the address data instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found)"
           },
           "response": [
             {
@@ -188,7 +188,7 @@
                     }
                   ]
                 },
-                "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against Royal Mail PAF instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found)"
+                "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against the address data instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found)"
               },
               "status": "OK",
               "code": 200,
@@ -1422,7 +1422,7 @@
               ],
               "variable": []
             },
-            "description": "Every Royal Mail PAF address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.\n\nBilling: 1 address credit per page found; not found is free\n\nStatus: preview"
+            "description": "Every address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.\n\nBilling: 1 address credit per page found; not found is free\n\nStatus: preview"
           },
           "response": [
             {
@@ -1464,7 +1464,7 @@
                   ],
                   "variable": []
                 },
-                "description": "Every Royal Mail PAF address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.\n\nBilling: 1 address credit per page found; not found is free\n\nStatus: preview"
+                "description": "Every address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.\n\nBilling: 1 address credit per page found; not found is free\n\nStatus: preview"
               },
               "status": "OK",
               "code": 200,
@@ -1623,7 +1623,7 @@
                 }
               ]
             },
-            "description": "The full PAF address for an address suggestion's id, ready to save on the order. Ids hold within the PAF edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
+            "description": "The full address for an address suggestion's id, ready to save on the order. Ids hold within the edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
           },
           "response": [
             {
@@ -1660,7 +1660,7 @@
                     }
                   ]
                 },
-                "description": "The full PAF address for an address suggestion's id, ready to save on the order. Ids hold within the PAF edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
+                "description": "The full address for an address suggestion's id, ready to save on the order. Ids hold within the edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
               },
               "status": "OK",
               "code": 200,
@@ -1704,11 +1704,11 @@
                 {
                   "key": "udprn",
                   "value": "90000001",
-                  "description": "Royal Mail's Unique Delivery Point Reference Number (up to 8 digits)."
+                  "description": "The Unique Delivery Point Reference Number (up to 8 digits)."
                 }
               ]
             },
-            "description": "The full PAF address for a UDPRN, Royal Mail's number for one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
+            "description": "The full address for a UDPRN, the number of one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
           },
           "response": [
             {
@@ -1740,11 +1740,11 @@
                     {
                       "key": "udprn",
                       "value": "90000001",
-                      "description": "Royal Mail's Unique Delivery Point Reference Number (up to 8 digits)."
+                      "description": "The Unique Delivery Point Reference Number (up to 8 digits)."
                     }
                   ]
                 },
-                "description": "The full PAF address for a UDPRN, Royal Mail's number for one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
+                "description": "The full address for a UDPRN, the number of one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.\n\nBilling: 1 address credit when found\n\nStatus: preview"
               },
               "status": "OK",
               "code": 200,

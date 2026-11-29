@@ -4,7 +4,7 @@ Tags: postcode, uk postcode, woocommerce, address lookup, contact form 7
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Check UK postcodes at WooCommerce checkout and add a postcode checker to any pag
 Stop undeliverable orders and typo'd addresses before they happen. ClearPostcode formats, suggests and checks UK postcodes as your customers type, at WooCommerce checkout and in your forms, and checks them again on your server when the order is placed.
 
 * **Postcode finder as they type:** the postcode field formats itself, suggests postcodes, and says straight away when a postcode is mistyped, retired (with its live replacement in one click) or brand new. Full keyboard use and screen-reader announcements. Works on the classic checkout, the Checkout block and My account addresses.
-* **Address lookup:** with a publishable key whose account has Address lookup switched on, the same box finds the full Royal Mail address from a postcode or the start of the address, and the address fields fill.
+* **Address lookup:** with a publishable key whose account has Address lookup switched on, the same box finds the full address from a postcode or the start of the address, and the address fields fill.
 * **Checked as the order is placed:** billing and shipping postcodes are checked on your server, on the classic checkout and the Checkout block. If the service can't be reached, the order goes through: your checkout never stalls.
 * **Contact Form 7 and WPForms:** a `[postcode* your-postcode]` tag for Contact Form 7, and the CSS class `clear-postcode` on any WPForms text field, give your forms the finder and the same check on sending.
 * **Postcode checker:** `[clear_postcode_lookup]` shows a box where visitors type a postcode and see its council, ward, constituency, region and country as they type.
@@ -74,6 +74,9 @@ Contact Form 7: add `[postcode* your-postcode]` to your form (`[postcode your-po
 BT postcodes are checked by format only.
 
 == Changelog ==
+
+= 1.1.1 =
+* Documentation: wording in the README and package descriptions.
 
 = 1.1.0 =
 * The postcode finder: postcodes formatted, suggested and checked as customers type, at checkout (classic and block), on My account addresses and in forms, with a clear message for a mistyped, retired or brand-new postcode.

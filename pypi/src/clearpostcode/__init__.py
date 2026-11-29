@@ -1,5 +1,5 @@
 """ClearPostcode: UK postcode data (lookup, validation, autocomplete, nearest, reverse geocoding, distance, districts,
-sectors, areas and places) and Address lookup (Royal Mail PAF, early access), sync and async.
+sectors, areas and places) and Address lookup (early access), sync and async.
 Docs: https://clearpostcode.co.uk/developers/docs"""
 
 from ._async_client import AsyncClearPostcode

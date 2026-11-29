@@ -6,8 +6,7 @@ the distance between two postcodes and search places. Built on the ONS Postcode 
 start: **10,000 postcode lookups a month, free, no card.**
 
 Two products, one key: **Postcode data** (every UK postcode with its council, ward, constituency, coordinates and more,
-from open data) and **Address lookup** (every address at a postcode, from Royal Mail PAF; early access, switched on per
-account).
+from open data) and **Address lookup** (every address at a postcode; early access, switched on per account).
 
 - **Website and free key:** https://clearpostcode.co.uk/developers
 - **Docs, every field:** https://clearpostcode.co.uk/developers/docs

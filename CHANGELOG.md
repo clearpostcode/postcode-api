@@ -1,5 +1,13 @@
 # What's new
 
+## WordPress plugin 1.1.1 (29 November 2026)
+
+- Documentation: wording in the README and package descriptions.
+
+## JavaScript 2.1.2 and Python 2.0.1 (29 November 2026)
+
+- Documentation: wording in the README and package descriptions.
+
 ## WordPress plugin 1.1.0 (28 November 2026)
 
 - **The postcode finder at checkout:** postcodes formatted, suggested and checked as customers type, on the classic
@@ -26,7 +34,7 @@
   suggests postcodes, checks the postcode and fills the council, county, constituency and more. A mistyped, retired or
   brand-new postcode gets a clear message, and a retired one offers its live replacement in one click.
 - **Address lookup in the same box.** With a publishable key whose account has Address lookup, the customer types a
-  postcode or the start of an address, picks it, and the address fields fill with Royal Mail's own lines.
+  postcode or the start of an address, picks it, and the address fields fill.
 - **Built for every shopper:** an ARIA combobox with full keyboard use and screen-reader announcements, a light theme
   you can restyle with CSS variables, no animation, and about 8 KB gzipped with no dependencies.
 - **Anywhere you build:** `clearpostcode/widget` for bundlers, `<PostcodeFinder>` and `usePostcodeFinder()` in
@@ -45,7 +53,7 @@ The ClearPostcode SDKs, rebuilt to the standard of the best API clients, on the 
   `Retry-After` and the `RateLimit` headers. Every result carries its rate-limit state.
 - **Pages and bulk calls without the bookkeeping.** Iterate every postcode in a district, or every address at a
   postcode, with one loop. Bulk lookups take lists of any length and send them 100 at a time.
-- **Address lookup.** Full Royal Mail addresses: suggestions as the customer types (with postcode, street and building
+- **Address lookup.** Full addresses: suggestions as the customer types (with postcode, street and building
   containers), retrieve, every address at a postcode, and lookup by UDPRN. Early access, switched on per account.
 - **JavaScript:** ESM and CommonJS, Node 20+, Bun, Deno and Workers, no dependencies, and `clearpostcode/browser` for
   web pages, which takes publishable keys only and sends no preflight.

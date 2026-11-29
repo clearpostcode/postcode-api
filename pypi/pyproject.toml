@@ -1,12 +1,12 @@
 [project]
 name = "clearpostcode"
-version = "2.0.0"
-description = "UK postcode lookup API client: validate, autocomplete, nearest, reverse geocode, distance, council, ward and constituency, plus Royal Mail address lookup. Typed, sync and async, retries built in."
+version = "2.0.1"
+description = "UK postcode lookup API client: validate, autocomplete, nearest, reverse geocode, distance, council, ward and constituency, plus address lookup. Typed, sync and async, retries built in."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "ClearPostcode", email = "hello@clearpostcode.co.uk" }]
-keywords = ["postcode", "uk postcode", "postcode lookup", "postcode api", "postcode validation", "postcode autocomplete", "address lookup", "royal mail paf", "reverse geocode", "geocoding", "council", "ward", "constituency"]
+keywords = ["postcode", "uk postcode", "postcode lookup", "postcode api", "postcode validation", "postcode autocomplete", "address lookup", "reverse geocode", "geocoding", "council", "ward", "constituency"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",

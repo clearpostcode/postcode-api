@@ -454,7 +454,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -631,7 +631,7 @@
      "Postcodes"
     ],
     "summary": "Validate a postcode",
-    "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against Royal Mail PAF instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).",
+    "description": "Three answers in one: is the format valid, is it in the current edition (known), and is it live. Northern Ireland (BT) postcodes are checked by format only and come back with coverage \"not_covered\"; on a key with Address lookup they are checked against the address data instead and come back covered. New-build postcodes can take up to a quarter to reach the open data, so treat known: false as \"check again\", never as \"wrong\".\n\nBilling: 1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found). Works with publishable (browser) keys. Can be tried without a key (rate-limited per network).",
     "parameters": [
      {
       "name": "postcode",
@@ -1024,7 +1024,7 @@
       }
      }
     },
-    "x-billing": "1 lookup when known; otherwise free (a BT postcode checked against PAF: 1 address credit when found)"
+    "x-billing": "1 lookup when known; otherwise free (a BT postcode checked against the address data: 1 address credit when found)"
    }
   },
   "/postcodes/{postcode}/nearest": {
@@ -1327,7 +1327,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -3719,7 +3719,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -4331,7 +4331,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -4807,7 +4807,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -5317,7 +5317,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -5770,7 +5770,7 @@
            "type": "https://clearpostcode.co.uk/developers/docs/errors#not_covered",
            "title": "Northern Ireland postcode",
            "status": 404,
-           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup on Royal Mail's Postcode Address File.",
+           "detail": "A Northern Ireland (BT) postcode in a valid format. Postcode data covers Great Britain, the Channel Islands and the Isle of Man; Northern Ireland addresses are served by Address lookup.",
            "instance": "/v1/…",
            "request_id": "8f1c2a7d9b3e4f60-LHR"
           }
@@ -6734,7 +6734,7 @@
      "Addresses"
     ],
     "summary": "Addresses at a postcode (early access)",
-    "description": "Every Royal Mail PAF address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.",
+    "description": "Every address at a postcode, in delivery order: line_1 to line_3, post_town, postcode, organisation, building and UDPRN, up to 100 an answer. A postcode with more pages on: pass meta.next_cursor as cursor= (meta.total says how many there are). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit per page found; not found is free. Works with publishable (browser) keys.",
     "parameters": [
      {
       "name": "postcode",
@@ -7702,7 +7702,7 @@
      "Addresses"
     ],
     "summary": "Resolve a suggestion (early access)",
-    "description": "The full PAF address for an address suggestion's id, ready to save on the order. Ids hold within the PAF edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.",
+    "description": "The full address for an address suggestion's id, ready to save on the order. Ids hold within the edition that issued them; an older one answers not_found, so suggest again. Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.",
     "parameters": [
      {
       "name": "id",
@@ -8164,13 +8164,13 @@
      "Addresses"
     ],
     "summary": "One address by UDPRN (early access)",
-    "description": "The full PAF address for a UDPRN, Royal Mail's number for one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.",
+    "description": "The full address for a UDPRN, the number of one delivery point (a stored address, re-checked). Early access: a key answers once the business it serves has Address lookup switched on in the dashboard (End User Terms accepted). The account's first business gets 50 free addresses to test with, for 90 days from its first lookup; businesses added later start with a pack. Join at clearpostcode.co.uk/address-lookup.\n\nBilling: 1 address credit when found. Works with publishable (browser) keys.",
     "parameters": [
      {
       "name": "udprn",
       "in": "path",
       "required": true,
-      "description": "Royal Mail's Unique Delivery Point Reference Number (up to 8 digits).",
+      "description": "The Unique Delivery Point Reference Number (up to 8 digits).",
       "schema": {
        "type": "string"
       },
@@ -10137,7 +10137,7 @@
     "properties": {
      "udprn": {
       "type": "string",
-      "description": "Royal Mail's Unique Delivery Point Reference Number."
+      "description": "The Unique Delivery Point Reference Number: one delivery point's own number."
      },
      "umprn": {
       "type": [
@@ -10361,7 +10361,7 @@
     "properties": {
      "edition": {
       "type": "string",
-      "description": "The Royal Mail PAF edition answering."
+      "description": "The address data edition answering."
      },
      "coverage": {
       "type": "string"
@@ -10371,7 +10371,7 @@
      },
      "acknowledgement": {
       "type": "string",
-      "description": "Royal Mail's ownership of PAF data: show it where your product credits its data."
+      "description": "The data owner's credit line: show it where your product credits its data."
      },
      "terms": {
       "type": "string",
@@ -10478,7 +10478,7 @@
      },
      "acknowledgement": {
       "type": "string",
-      "description": "Royal Mail's ownership of PAF data, on an answer that used it (a Northern Ireland postcode validated against PAF)."
+      "description": "The data owner's credit line, on an answer that used address data (a Northern Ireland postcode validated against it)."
      }
     },
     "required": [

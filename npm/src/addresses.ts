@@ -3,7 +3,7 @@ import { type RequestOptions, type Result, Transport } from "./http.ts";
 import { type Page, pageOf, every } from "./page.ts";
 
 /**
- * Address lookup (Royal Mail PAF, early access), behind one adapter: each SDK call names its operation and parameters
+ * Address lookup (early access), behind one adapter: each SDK call names its operation and parameters
  * here and nowhere else, so a change to an address route is one edit. A key is always needed, and the business it
  * serves must have Address lookup switched on in the dashboard; otherwise the API answers 403
  * address_lookup_not_enabled (a PermissionDeniedError).
@@ -55,7 +55,7 @@ export class Addresses {
     return this.#t.request(r.op, { path: { [r.id]: id } }, options);
   }
 
-  /** The full address for a UDPRN, Royal Mail's number for one delivery point (1 address credit). */
+  /** The full address for a UDPRN, the number of one delivery point (1 address credit). */
   byUdprn(udprn: string | number, options: RequestOptions = {}): Promise<Result<Address, AddressMeta>> {
     const r = ROUTES.byUdprn;
     return this.#t.request(r.op, { path: { [r.udprn]: String(udprn) } }, options);

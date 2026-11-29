@@ -261,7 +261,7 @@ class Account:
 
 
 class Addresses:
-    """Address lookup (Royal Mail PAF, early access). Needs a key whose business has Address lookup switched on in the
+    """Address lookup (early access). Needs a key whose business has Address lookup switched on in the
     dashboard; until then every call raises PermissionDeniedError with code address_lookup_not_enabled."""
 
     def __init__(self, client: ClearPostcode) -> None:
@@ -287,5 +287,5 @@ class Addresses:
         return self._c._send(_calls.address_retrieve(id_))
 
     def by_udprn(self, udprn: str | int) -> Result[Address, AddressMeta]:
-        """The full address for a UDPRN, Royal Mail's number for one delivery point (1 address credit)."""
+        """The full address for a UDPRN, the number of one delivery point (1 address credit)."""
         return self._c._send(_calls.address_by_udprn(udprn))
